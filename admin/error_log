@@ -1,0 +1,82 @@
+[30-Jul-2025 07:54:41 UTC] PHP Warning:  Undefined array key "icon" in /home/birmanni/public_html/admin/features.php on line 6
+[30-Jul-2025 07:54:41 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/features.php:2) in /home/birmanni/public_html/admin/features.php on line 13
+[30-Jul-2025 07:55:11 UTC] PHP Warning:  Undefined array key "icon" in /home/birmanni/public_html/admin/features.php on line 6
+[30-Jul-2025 07:55:11 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/features.php:2) in /home/birmanni/public_html/admin/features.php on line 13
+[30-Jul-2025 07:55:22 UTC] PHP Warning:  Undefined array key "icon" in /home/birmanni/public_html/admin/features.php on line 6
+[30-Jul-2025 07:55:22 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/features.php:2) in /home/birmanni/public_html/admin/features.php on line 13
+[30-Jul-2025 07:55:52 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'birmanni_db.bioServices' doesn't exist in /home/birmanni/public_html/config.php:85
+Stack trace:
+#0 /home/birmanni/public_html/config.php(85): mysqli->query('SELECT * FROM b...')
+#1 /home/birmanni/public_html/config.php(95): Database->executeQuery('SELECT * FROM b...')
+#2 /home/birmanni/public_html/admin/ourServices.php(5): Database->select('bioServices', '*')
+#3 {main}
+  thrown in /home/birmanni/public_html/config.php on line 85
+[30-Jul-2025 07:58:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'birmanni_db.bioServices' doesn't exist in /home/birmanni/public_html/config.php:85
+Stack trace:
+#0 /home/birmanni/public_html/config.php(85): mysqli->query('SELECT * FROM b...')
+#1 /home/birmanni/public_html/config.php(95): Database->executeQuery('SELECT * FROM b...')
+#2 /home/birmanni/public_html/admin/ourServices.php(107): Database->select('bioServices')
+#3 {main}
+  thrown in /home/birmanni/public_html/config.php on line 85
+[30-Jul-2025 07:58:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'birmanni_db.bioServices' doesn't exist in /home/birmanni/public_html/config.php:85
+Stack trace:
+#0 /home/birmanni/public_html/config.php(85): mysqli->query('SELECT * FROM b...')
+#1 /home/birmanni/public_html/config.php(95): Database->executeQuery('SELECT * FROM b...')
+#2 /home/birmanni/public_html/admin/ourServices.php(107): Database->select('bioServices')
+#3 {main}
+  thrown in /home/birmanni/public_html/config.php on line 85
+[30-Jul-2025 08:52:52 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/banner.php:2) in /home/birmanni/public_html/admin/banner.php on line 52
+[30-Jul-2025 08:54:32 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/banner.php:2) in /home/birmanni/public_html/admin/banner.php on line 31
+[14-Aug-2025 16:28:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'birmanni_db.bioServices' doesn't exist in /home/birmanni/public_html/config.php:85
+Stack trace:
+#0 /home/birmanni/public_html/config.php(85): mysqli->query('SELECT * FROM b...')
+#1 /home/birmanni/public_html/config.php(95): Database->executeQuery('SELECT * FROM b...')
+#2 /home/birmanni/public_html/admin/ourServices.php(107): Database->select('bioServices')
+#3 {main}
+  thrown in /home/birmanni/public_html/config.php on line 85
+[14-Aug-2025 16:28:52 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'birmanni_db.bioServices' doesn't exist in /home/birmanni/public_html/config.php:85
+Stack trace:
+#0 /home/birmanni/public_html/config.php(85): mysqli->query('SELECT * FROM b...')
+#1 /home/birmanni/public_html/config.php(95): Database->executeQuery('SELECT * FROM b...')
+#2 /home/birmanni/public_html/admin/ourServices.php(107): Database->select('bioServices')
+#3 {main}
+  thrown in /home/birmanni/public_html/config.php on line 85
+[18-Aug-2025 09:16:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'birmanni_db.bioServices' doesn't exist in /home/birmanni/public_html/config.php:85
+Stack trace:
+#0 /home/birmanni/public_html/config.php(85): mysqli->query('SELECT * FROM b...')
+#1 /home/birmanni/public_html/config.php(95): Database->executeQuery('SELECT * FROM b...')
+#2 /home/birmanni/public_html/admin/ourServices.php(107): Database->select('bioServices')
+#3 {main}
+  thrown in /home/birmanni/public_html/config.php on line 85
+[20-Aug-2025 10:49:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'birmanni_db.bioServices' doesn't exist in /home/birmanni/public_html/config.php:85
+Stack trace:
+#0 /home/birmanni/public_html/config.php(85): mysqli->query('SELECT * FROM b...')
+#1 /home/birmanni/public_html/config.php(95): Database->executeQuery('SELECT * FROM b...')
+#2 /home/birmanni/public_html/admin/ourServices.php(107): Database->select('bioServices')
+#3 {main}
+  thrown in /home/birmanni/public_html/config.php on line 85
+[20-Aug-2025 11:36:58 UTC] PHP Warning:  Undefined array key "icon" in /home/birmanni/public_html/admin/features.php on line 6
+[20-Aug-2025 11:36:58 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/features.php:2) in /home/birmanni/public_html/admin/features.php on line 13
+[20-Aug-2025 11:38:23 UTC] PHP Warning:  Undefined array key "icon" in /home/birmanni/public_html/admin/features.php on line 6
+[20-Aug-2025 11:38:23 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/features.php:2) in /home/birmanni/public_html/admin/features.php on line 13
+[20-Aug-2025 11:39:56 UTC] PHP Warning:  Undefined array key "icon" in /home/birmanni/public_html/admin/features.php on line 6
+[20-Aug-2025 11:39:56 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/features.php:2) in /home/birmanni/public_html/admin/features.php on line 13
+[27-Aug-2025 12:25:10 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/banner.php:2) in /home/birmanni/public_html/admin/banner.php on line 52
+[27-Aug-2025 12:26:53 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/banner.php:2) in /home/birmanni/public_html/admin/banner.php on line 31
+[29-Sep-2025 11:21:49 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/banner.php:2) in /home/birmanni/public_html/admin/banner.php on line 52
+[29-Sep-2025 11:21:53 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/banner.php:2) in /home/birmanni/public_html/admin/banner.php on line 52
+[29-Sep-2025 11:33:46 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/banner.php:2) in /home/birmanni/public_html/admin/banner.php on line 31
+[29-Sep-2025 11:34:07 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/banner.php:2) in /home/birmanni/public_html/admin/banner.php on line 31
+[29-Sep-2025 11:42:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/banner.php:2) in /home/birmanni/public_html/admin/banner.php on line 52
+[29-Sep-2025 11:42:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/banner.php:2) in /home/birmanni/public_html/admin/banner.php on line 52
+[29-Sep-2025 11:42:35 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/banner.php:2) in /home/birmanni/public_html/admin/banner.php on line 52
+[29-Sep-2025 11:46:09 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/banner.php:2) in /home/birmanni/public_html/admin/banner.php on line 31
+[10-Jan-2026 18:42:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'birmanni_db.bioServices' doesn't exist in /home/birmanni/public_html/config.php:85
+Stack trace:
+#0 /home/birmanni/public_html/config.php(85): mysqli->query('SELECT * FROM b...')
+#1 /home/birmanni/public_html/config.php(95): Database->executeQuery('SELECT * FROM b...')
+#2 /home/birmanni/public_html/admin/ourServices.php(107): Database->select('bioServices')
+#3 {main}
+  thrown in /home/birmanni/public_html/config.php on line 85
+[24-Jun-2026 12:48:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/banner.php:2) in /home/birmanni/public_html/admin/banner.php on line 31
+[24-Jun-2026 12:49:29 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/birmanni/public_html/admin/banner.php:2) in /home/birmanni/public_html/admin/banner.php on line 52
