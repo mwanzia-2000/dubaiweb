@@ -87,7 +87,7 @@ foreach ($products as $product) {
                         }
                       }
                       ?>
-                      <img src="assets/img/product/<?= $image_url ?>" class="img-fluid" alt="Birmann ICT<?= $product['product_name'] ?>">
+                      <img src="assets/img/product/<?= $image_url ?>" class="img-fluid" alt="Birmann ITC<?= $product['product_name'] ?>">
                       <div class="portfolio-info">
                         <h4><?= htmlspecialchars($product['product_name']) ?></h4>
                         <p><?= $product['description'] ?></p>

@@ -76,13 +76,13 @@ body {
 }
 
 a {
-  color: var(--accent-color);
+  color: #FFA000;
   text-decoration: none;
   transition: 0.3s;
 }
 
 a:hover {
-  color: color-mix(in srgb, var(--accent-color), transparent 25%);
+  color: color-mix(in srgb, var(#b1870b), transparent 25%);
   text-decoration: none;
 }
 
@@ -787,7 +787,7 @@ section,
 }
 .carousel-container p {
   color: #ffffff;
-  font-family: var(--heading-font);
+  font-family: Fira Code;
   font-size: 30px;
   font-weight: 700;
   line-height: 1.5;

@@ -4,7 +4,7 @@
         <div class="row gy-4">
             <div class="col-lg-4 col-md-6 col-sm-12 footer-about mb-4">
                 
-                    <span>Birmann </span>
+                    <span>Birmann ITC</span>
                 
                 <div class="footer-contact pt-3">
                     <p><strong>Location:</strong> <?php echo  $contact_boxData[0]['value']; ?></p>
@@ -16,11 +16,11 @@
             <div class="col-lg-4 col-md-6 col-sm-12 footer-links mb-4">
                 <h4>Useful Links</h4>
                 <ul>
-                    <li><i class="bi bi-chevron-right"></i> <a href="./">Home</a></li>
-                    <li><i class="bi bi-chevron-right"></i> <a href="about.php">About Us</a></li>
-                    <li><i class="bi bi-chevron-right"></i> <a href="products.php">Products</a></li>
-                    <li><i class="bi bi-chevron-right"></i> <a href="services.php">Services</a></li>
-                    <li><i class="bi bi-chevron-right"></i> <a href="contact.php">Contact</a></li>
+<li><!-- <i class="bi bi-chevron-right"></i> --> <a href="./">Home</a></li>
+<li><!-- <i class="bi bi-chevron-right"></i> --> <a href="about">About Us</a></li>
+<li><!-- <i class="bi bi-chevron-right"></i> --> <a href="products">Products</a></li>
+<li><!-- <i class="bi bi-chevron-right"></i> --> <a href="services">Services</a></li>
+<li><!-- <i class="bi bi-chevron-right"></i> --> <a href="contact">Contact</a></li>
                 </ul>
             </div>
 
@@ -33,7 +33,7 @@
     </div>
 
     <div class="container copyright text-center mt-4">
-        <p>© <span>Copyright 2025 BirmannItc</span> <strong class="px-1 sitename"> <a href="https:/Birmann/"> Birmann </a></strong> <span>All rights reserved</span></p>
+        <p>© <span>Copyright 2026</span> <strong class="px-1 sitename"> <a href="https://birmannitc.com/"> Birmannitc </a></strong> <span>All rights reserved</span></p>
     </div>
 
     <style>

@@ -16,14 +16,15 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['add'])) {
         if (move_uploaded_file($_FILES['image']['tmp_name'], $target)) {
             $title = $_POST['title'];
             $description = $_POST['description'];
+            $button_text = $_POST['button_text'];
+            $button_link = $_POST['button_link'];
             
-            
-
             $data = [
                 'image' => $newImageName,
                 'title' => $title,
                 'description' => $description,
-                
+                'button_text' => $button_text,
+                'button_link' => $button_link
             ];
 
             $query->insert('banners', $data);
@@ -167,7 +168,7 @@ if (isset($_GET['delete'])) {
                                     <td><?php echo $banner['button_link']; ?></td>
                                     <td>
                                         <button onclick="deleteBanner(<?php echo $banner['id']; ?>)" type="button"
-                                            class="btn btn-danger" onclick="deleteProduct(2)">Delete</button>
+                                            class="btn btn-danger">Delete</button>
                                     </td>
                                 </tr>
                             <?php endforeach; ?>
