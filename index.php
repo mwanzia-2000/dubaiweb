@@ -48,6 +48,50 @@ foreach ($serviceItems as $item) {
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/css/main.css" rel="stylesheet">
+  
+  <style>
+    /* Banner Title & Description Styles */
+    .banner-title, .banner-description {
+        display: inline-block;
+        color: #ffffff;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.15); /* Reduced shadow for more transparency */
+        margin: 10px 0;
+        line-height: 1.4;
+        border: 1px solid rgba(255,255,255,0.1); /* Subtle border */
+        text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+    
+    .banner-title {
+        padding: 15px 35px;
+        border-radius: 50px;
+        font-weight: 700;
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+        background-color: rgba(52, 152, 219, 0.4); /* 40% opacity - more transparent */
+        backdrop-filter: blur(4px); /* Optional: adds blur effect */
+        -webkit-backdrop-filter: blur(4px);
+    }
+    
+    .banner-description {
+        padding: 12px 30px;
+        border-radius: 50px;
+        font-weight: 500;
+        font-size: 1.1rem;
+        max-width: 80%;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        margin-top: 0;
+        line-height: 1.8;
+        background-color: rgba(52, 152, 219, 0.3); /* 30% opacity - more transparent */
+        backdrop-filter: blur(4px); /* Optional: adds blur effect */
+        -webkit-backdrop-filter: blur(4px);
+    }
+
+    /* Optional: Add hover effect to show more opacity on hover */
+    .banner-title:hover, .banner-description:hover {
+        background-color: rgba(52, 152, 219, 0.6) !important;
+        transition: background-color 0.3s ease;
+    }
+  </style>
 </head>
 
 <body class="index-page">
@@ -58,24 +102,29 @@ foreach ($serviceItems as $item) {
 
     <!-- Hero Section -->
     <section id="hero" class="hero section">
-
-     
-         <div id="hero-carousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
-
+      <div id="hero-carousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
 
         <?php foreach ($banners as $banner): ?>
           <div class="carousel-item <?php echo ($banner === reset($banners)) ? 'active' : ''; ?>">
             <img src="assets/img/banners/<?php echo $banner['image']; ?>" alt="Birmann ICT - <?php echo $banner['title']; ?>">
             <div class="carousel-container">
-              <h2><?php echo '<span>' . explode(' ', $banner['title'])[0] . '</span> ' . implode(' ', array_slice(explode(' ', $banner['title']), 1)); ?></h2>
-              <p><?php echo $banner['description']; ?></p>
-              <!--<<a href="<?php echo $banner['button_link']; ?>" class="btn-get-started"><?php echo $banner['button_text']; ?></a>-->
+              
+              <!-- Title with more transparent background -->
+              <h2 class="banner-title" style="background-color: <?php echo isset($banner['description_bg_color']) ? $banner['description_bg_color'] : 'rgba(52, 152, 219, 0.4)'; ?>;">
+                <?php echo '<span>' . explode(' ', $banner['title'])[0] . '</span> ' . implode(' ', array_slice(explode(' ', $banner['title']), 1)); ?>
+              </h2>
+              
+              <!-- Description with more transparent background -->
+              <p class="banner-description" style="background-color: <?php echo isset($banner['description_bg_color']) ? $banner['description_bg_color'] : 'rgba(52, 152, 219, 0.3)'; ?>;">
+                <?php echo $banner['description']; ?>
+              </p>
+              
+              <!--<a href="<?php echo $banner['button_link']; ?>" class="btn-get-started"><?php echo $banner['button_text']; ?></a>-->
+              
             </div>
           </div><!-- End of Carousel Item -->
-
         <?php endforeach; ?>
         
-
         <a class="carousel-control-prev" href="#hero-carousel" role="button" data-bs-slide="prev">
           <!--<span class="carousel-control-prev-icon bi bi-chevron-left" aria-hidden="true"></span>-->
         </a>
@@ -84,7 +133,6 @@ foreach ($serviceItems as $item) {
           <!--<span class="carousel-control-next-icon bi bi-chevron-right" aria-hidden="true"></span>-->
         </a>
         
-
       </div>
 
       <div class="featured container">
@@ -197,21 +245,6 @@ foreach ($serviceItems as $item) {
       </div>
     </section><!-- End of Services Section -->
 
-       
-
-
-
-
-
-
-
-
-
-
-
-
-
-
   </main>
 
   <?php include 'includes/footer.php' ?>
@@ -232,26 +265,27 @@ foreach ($serviceItems as $item) {
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
-<!-- WhatsApp Floating Button -->
-<a href="https://wa.me/+971542187022"
-   class="whatsapp-float animate-bounce"
-   target="_blank"
-   title="Chat with us on WhatsApp">
-  <i class="bi bi-whatsapp"></i>
-</a>
+  
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/+971542187022"
+     class="whatsapp-float animate-bounce"
+     target="_blank"
+     title="Chat with us on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
 
-<!-- Phone Floating Button -->
-<a href="tel:+971 54 218 7022"
-   class="phone-float animate-ring"
-   title="Call Us">
-   <img src="https://i.imgur.com/FZuns9L.png" alt="Phone">
-</a>
+  <!-- Phone Floating Button -->
+  <a href="tel:+971 54 218 7022"
+     class="phone-float animate-ring"
+     title="Call Us">
+     <img src="https://i.imgur.com/FZuns9L.png" alt="Phone">
+  </a>
 
-<!-- Email Floating Button -->
-<a href="mailto:info@birmannitc.com"
-   class="email-float animate-pulse"
-   title="Email Us">
-  <i class="bi bi-envelope-fill"></i>
-</a>
+  <!-- Email Floating Button -->
+  <a href="mailto:info@birmannitc.com"
+     class="email-float animate-pulse"
+     title="Email Us">
+    <i class="bi bi-envelope-fill"></i>
+  </a>
 </body>
 </html>

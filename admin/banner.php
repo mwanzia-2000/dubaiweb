@@ -18,13 +18,15 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['add'])) {
             $description = $_POST['description'];
             $button_text = $_POST['button_text'];
             $button_link = $_POST['button_link'];
+            $description_bg_color = $_POST['description_bg_color']; // New field
             
             $data = [
                 'image' => $newImageName,
                 'title' => $title,
                 'description' => $description,
                 'button_text' => $button_text,
-                'button_link' => $button_link
+                'button_link' => $button_link,
+                'description_bg_color' => $description_bg_color // Add to database
             ];
 
             $query->insert('banners', $data);
@@ -75,6 +77,25 @@ if (isset($_GET['delete'])) {
     <!-- CSS files -->
     <?php include 'includes/css.php'; ?>
     <link href="../favicon.ico" rel="icon">
+    
+    <style>
+        .description-preview {
+            display: inline-block;
+            padding: 10px 15px;
+            border-radius: 5px;
+            max-width: 300px;
+            word-wrap: break-word;
+        }
+        .color-preview {
+            width: 30px;
+            height: 30px;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+            display: inline-block;
+            vertical-align: middle;
+            margin-left: 10px;
+        }
+    </style>
 </head>
 
 <body class="hold-transition sidebar-mini">
@@ -120,6 +141,18 @@ if (isset($_GET['delete'])) {
                                                 placeholder="Description" required></textarea>
                                         </div>
                                         <div class="form-group">
+    <label for="description_bg_color">Description Background Color (with opacity)</label>
+    <div class="input-group">
+        <input type="text" class="form-control" id="description_bg_color" 
+               name="description_bg_color" value="rgba(52, 152, 219, 0.7)" 
+               placeholder="rgba(52, 152, 219, 0.7)" required>
+        <div class="input-group-append">
+            <span class="input-group-text" id="colorPreview" style="background-color: rgba(52, 152, 219, 0.7); width: 40px;"></span>
+        </div>
+    </div>
+    <small class="form-text text-muted">Use rgba(red, green, blue, opacity) - opacity from 0 to 1 (e.g., rgba(52, 152, 219, 0.7))</small>
+</div>
+                                        <div class="form-group">
                                             <label for="button_text">Button Text</label>
                                             <input type="text" class="form-control" id="button_text" name="button_text"
                                                 placeholder="Button text" maxlength="100" required>
@@ -163,7 +196,11 @@ if (isset($_GET['delete'])) {
                                     <td><img src="../assets/img/banners/<?php echo $banner['image']; ?>"
                                             alt="<?php echo $banner['title']; ?>" width="100"></td>
                                     <td><?php echo $banner['title']; ?></td>
-                                    <td><?php echo $banner['description']; ?></td>
+                                    <td>
+                                        <div class="description-preview" style="background-color: <?php echo isset($banner['description_bg_color']) ? $banner['description_bg_color'] : '#04273f'; ?>; color: #ffffff;">
+                                            <?php echo $banner['description']; ?>
+                                        </div>
+                                    </td>
                                     <td><?php echo $banner['button_text']; ?></td>
                                     <td><?php echo $banner['button_link']; ?></td>
                                     <td>
@@ -186,6 +223,18 @@ if (isset($_GET['delete'])) {
     <?php include 'includes/js.php'; ?>
 
     <script>
+        // Color picker preview
+        document.addEventListener('DOMContentLoaded', function() {
+            const colorInput = document.getElementById('description_bg_color');
+            const colorPreview = document.getElementById('colorPreview');
+            
+            if (colorInput && colorPreview) {
+                colorInput.addEventListener('input', function() {
+                    colorPreview.style.backgroundColor = this.value;
+                });
+            }
+        });
+
         function deleteBanner(id) {
             Swal.fire({
                 title: "Are you sure?",

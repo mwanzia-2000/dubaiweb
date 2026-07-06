@@ -878,8 +878,14 @@ section,
 @media (max-width: 768px) {
   .hero .carousel-item h2 {
     font-size: 30px;
+    background-color: rgba(0, 0, 0, 0.6); /* Black with 60% opacity */
+    color: #fff;                          /* White text */
+    display: inline-block;                /* Background wraps the text */
+    padding: 10px 15px;
+    border-radius: 5px;
   }
 }
+
 
 .hero .carousel-item p {
   animation: fadeInDown 1s both 0.2s;
